@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi CRM Basic</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    h1 {
+      color: #e0e0e0;
+      font-size: 3rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-align: center;
+      margin-bottom: 2.5rem;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+    }
+
+    button {
+      padding: 0.85rem 2.4rem;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #fff;
+      background: #e94560;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+      box-shadow: 0 4px 18px rgba(233, 69, 96, 0.35);
+    }
+
+    button:hover {
+      background: #c73652;
+      box-shadow: 0 6px 24px rgba(233, 69, 96, 0.5);
+    }
+
+    button:active {
+      transform: scale(0.97);
+    }
+
+    #mensaje {
+      margin-top: 1.5rem;
+      color: #a0c4ff;
+      font-size: 1rem;
+      opacity: 0;
+      transition: opacity 0.4s;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Bienvenido a mi CRM</h1>
+  <button onclick="mostrarMensaje()">Comenzar</button>
+  <p id="mensaje">¡Listo para gestionar tus contactos!</p>
+
+  <script>
+    function mostrarMensaje() {
+      const msg = document.getElementById('mensaje');
+      msg.style.opacity = msg.style.opacity === '1' ? '0' : '1';
+    }
+  </script>
+
+</body>
+</html>
